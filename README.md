@@ -1,6 +1,6 @@
 # Stoic.ai — An Audience with Marcus Aurelius
 
-**[Live Demo →](https://stoic-ai.vercel.app)**
+**[Live Demo →](https://stoic-ai-mu.vercel.app/)**
 
 ---
 
